@@ -1,4 +1,4 @@
-# Cross-cohort AD disease score, log1p(CP10k) version
+# Cross-cohort AD disease score
 
 This repo has the minimal code to reproduce the cross-cohort single-nucleus Alzheimer's disease (AD) score
 between two prefrontal-cortex snRNA-seq cohorts: **ROSMAP** (427 donors) and **SEA-AD** (84 donors).
