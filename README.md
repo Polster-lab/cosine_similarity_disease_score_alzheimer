@@ -74,3 +74,7 @@ the Allen Institute (`SEAAD_A9_RNAseq_final`).
 ## Environment
 
 Python 3.13. Install the packages with `pip install -r requirements.txt`.
+
+## License
+
+MIT — see `LICENSE`.
